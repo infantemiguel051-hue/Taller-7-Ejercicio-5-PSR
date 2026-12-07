@@ -1,0 +1,19 @@
+{
+    "name": "miguelmaldonado/ejercicio5psr",
+    "description": "Ejercicio 5 sobre plataforma académica con PSR",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Miguel",
+            "email": "infantemiguel051@gmail.com"
+        }
+    ],
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "Controller\\": "src/Controller/",
+            "Model\\": "src/Model",
+            "View\\": "src/View"
+        }
+    }
+}
